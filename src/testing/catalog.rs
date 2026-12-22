@@ -100,6 +100,16 @@ fn login_resmi_memakai_paket_dan_config_rakuos_hyprland() {
         sysc.greetd_cmd.as_deref(),
         Some("cagebreak -e -c /etc/greetd/cagebreak-greeter-config")
     );
+
+    // Paket duxlabs (sama dengan image Niri resmi), sedangkan binernya tetap
+    // dms-greeter.
+    let dux = cat.logins.iter().find(|l| l.id == "dux-greeter").unwrap();
+    assert_eq!(dux.name, "Dux Greeter");
+    assert_eq!(dux.packages, ["greetd", "dux-greeter"]);
+    assert_eq!(
+        dux.greetd_cmd.as_deref(),
+        Some("/usr/bin/dms-greeter --command @COMPOSITOR@")
+    );
 }
 
 #[test]

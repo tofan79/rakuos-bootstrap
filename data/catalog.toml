@@ -272,10 +272,10 @@ packages = ["yazi"]
 # Empat greeter resmi rakuos-hyprland. Perilaku paket dan config-nya diambil
 # dari `system_files/usr/libexec/rakuos-hyprland-greeter`; UI-nya tidak.
 [[logins]]
-id = "dms-greeter"
-name = "DMS Greeter"
+id = "dux-greeter"
+name = "Dux Greeter"
 description = "Dux greeter (greetd, Quickshell); follows the selected compositor"
-packages = ["greetd", "dms-greeter"]
+packages = ["greetd", "dux-greeter"]
 unit = "greetd.service"
 greetd_cmd = "/usr/bin/dms-greeter --command @COMPOSITOR@"
 greetd_user = "greeter"

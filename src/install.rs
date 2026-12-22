@@ -101,7 +101,7 @@ pub fn apply(cat: &Catalog, picks: &Picks, dry_run: bool, base_dir: &Path) -> Re
     let no_recommends: &[String] = picks.login.map_or(&[], |l| l.no_recommends.as_slice());
     if let Some(login) = picks.login {
         resolve_greeter_conflict(login, dry_run)?;
-        resolve_dms_quickshell(login, dry_run)?;
+        resolve_dux_quickshell(login, dry_run)?;
     }
     let excluded_packages: &[&str] = if picks.desktop.id == "miraclewm" {
         // RakuOS release-common already provides fedora-release-common and
@@ -318,11 +318,11 @@ fn install_set(
     run(pm, &args, dry_run)
 }
 
-/// DMS Greeter butuh `quickshell` atau `quickshell-git`; paket resmi memilih
-/// yang git agar satu runtime dengan shell DMS. Jangan masukkan langsung ke
+/// Dux Greeter butuh `quickshell` atau `quickshell-git`; paket resmi memilih
+/// yang git agar satu runtime dengan shell Dux. Jangan masukkan langsung ke
 /// daftar paket: kalau `quickshell` biasa sudah ada, keduanya bertabrakan.
-fn resolve_dms_quickshell(login: &Choice, dry_run: bool) -> Result<()> {
-    if login.id != "dms-greeter"
+fn resolve_dux_quickshell(login: &Choice, dry_run: bool) -> Result<()> {
+    if login.id != "dux-greeter"
         || package_installed("quickshell")
         || package_installed("quickshell-git")
     {

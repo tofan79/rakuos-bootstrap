@@ -74,9 +74,9 @@ Variants such as `sddm-wayland-miriway`, `sddm-wayland-miraclewm`,
 removes the known conflicting variant before installing the new one. If a
 manual install left both installed, remove the stale variant and re-run.
 
-### DMS Greeter cannot start
+### Dux Greeter cannot start
 
-DMS Greeter needs a Quickshell runtime. The wizard installs `quickshell-git` when
+Dux Greeter needs a Quickshell runtime. The wizard installs `quickshell-git` when
 neither `quickshell` nor `quickshell-git` is present. Do not install both; they
 conflict.
 

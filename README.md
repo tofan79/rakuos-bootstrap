@@ -76,7 +76,7 @@ agar dokumentasi tidak menyalin metadata yang bisa berubah.
 | File manager | Dolphin, HyprFM, Nautilus, Nemo, Superfile, Thunar, Yazi | Nautilus |
 | Browser | Brave, Chromium, Epiphany, Falkon, Firefox, Google Chrome, Helium, LibreWolf, Microsoft Edge, QuteBrowser, Vivaldi, Waterfox, Zen Browser | Firefox |
 | Desktop | Budgie, Hyprland, KineticWE, LXQt, MangoWM, MiracleWM, Sway, Umbriel | Budgie |
-| Login manager | DMS Greeter, Noctalia Greeter, SDDM, sysc-greet | SDDM |
+| Login manager | Dux Greeter, Noctalia Greeter, SDDM, sysc-greet | SDDM |
 
 Login manager hanya ditanyakan untuk Hyprland, MangoWM, dan Sway; SDDM menjadi
 pilihan awal. Budgie memakai SDDM Wayland yang dibawa grup desktopnya, dengan
